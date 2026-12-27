@@ -1,0 +1,46 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# 平台产物
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+android/app/*.json
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+macos/Pods/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+web/.dart_tool/
+
+# 敏感数据（严禁入库）
+secrets/
+*.pem
+*.key
+*.pfx
+*.p12
+deploy-packages/
+*.cipx
+ClassIsland-*/
+students*.json
+internal*.json
+
+# 日志 / 临时
+*.log
+logs/
+tmp/
+.DS_Store
+Thumbs.db
